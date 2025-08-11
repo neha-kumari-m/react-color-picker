@@ -1,12 +1,23 @@
-# React + Vite
+This is my first ever React project!
+It’s a super simple app where you can pick a color from a color picker, and it instantly changes the background color of a box. Seeing it change right in front of my eyes was actually pretty fun.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+📌 What it does
+1. Lets you pick a color from an <input type="color" />
+2. Changes the box’s background instantly
+3. Clean and minimal styling with CSS Flexbox
 
-Currently, two official plugins are available:
+🛠️ Tech I used
+1. React → for building the app
+2. useState → to store the selected color
+3. onChange → to detect when the color changes
+4. CSS → for layout and styling
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+📚 What I learned
+- How to use useState to track data in React
+- How onChange works for input fields
+- How to properly import files in a React project
+- The joy of seeing something update instantly on the screen 😄
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![Color Picker Screenshot](./screenshots/color-picker-preview.png)
+
